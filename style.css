@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+header {
+    height: 100vh;
+    background: linear-gradient(135deg, #6a00ff, #00d4ff);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 60px;
+    margin: 0;
+}
+
+.btn {
+    background: white;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.section {
+    padding: 100px 40px;
+}
+
+.features {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.box {
+    padding: 20px;
+    background: #222;
+    border-radius: 10px;
+}
+
+#camera {
+    border-radius: 10px;
+    border: 2px solid #555;
+}
+
+#result-box {
+    margin-top: 20px;
+    font-size: 25px;
+    background: #111;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mood Detector - AI Emotion Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+
+    <!-- Face Detection Library -->
+    <script defer src="https://cdn.jsdelivr.net/npm/face-api.js"></script>
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header id="hero-section">
+        <h1>AI Mood Detector</h1>
+        <p>Analyze your emotions in real-time using AI</p>
+        <a href="#detector" class="btn">Start Detection</a>
+    </header>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <h2>What is Mood Detection?</h2>
+        <p>This website detects your face emotions in real‑time using AI & computer vision.</p>
+        <div class="features">
+            <div class="box">😊 Happy</div>
+            <div class="box">😢 Sad</div>
+            <div class="box">😡 Angry</div>
+            <div class="box">😨 Fear</div>
+            <div class="box">😐 Neutral</div>
+            <div class="box">😮 Surprise</div>
+            <div class="box">🤢 Disgust</div>
+        </div>
+    </section>
+
+    <!-- Camera Section -->
+    <section class="section" id="detector">
+        <h2>Mood Detector Camera</h2>
+        <video id="camera" width="500" height="400" autoplay muted></video>
+        <canvas id="overlay"></canvas>
+
+        <div id="result-box">
+            <h3>Your Mood:</h3>
+            <p id="mood-text">Detecting...</p>
+        </div>
+    </section>
+
+    <!-- Long Scroll Section -->
+    <section class="section" id="info">
+        <h2>How does it work?</h2>
+        <p>Our AI analyzes over 10,000 micro‑expressions and maps them to the closest emotional category.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Created for Digital Fest | Powered by AI</p>
+    </footer>
+</body>
+</html>
